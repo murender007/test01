@@ -1,0 +1,7 @@
+org\example\ReadWord.class
+org\example\SplitDecorator.class
+org\example\Main.class
+org\example\WordDecorator.class
+org\example\Test.class
+org\example\TranslateDecorator.class
+org\example\ReadEnglishWord.class
